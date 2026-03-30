@@ -13,7 +13,7 @@ int main()
 {
 
     const int size = 10;
-    int scores[size] = {12,1,9,10,8,7,12,12,11,9};
+    int scores[size] = { 12,1,9,10,8,7,12,12,11,9 };
     const int sz = 7;
     int test[sz] = { 10,9,11,12,12,11,10 };
     vector<int>vec(scores, scores + 10);
@@ -44,6 +44,11 @@ int main()
         cout << vec[i] << " ";
     }
     cout << endl;
-
+    cout << "iterator it" << endl;
+    cout << "All scores: ";
+    vector<int>::iterator it;
+    for (it = vec.begin(); it < vec.end(); it++) {// -> i<vec.size()
+        cout << *it << " ";
+    }
 }
 
