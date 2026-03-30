@@ -20,6 +20,7 @@ int main()
     vec.push_back(12);
     //iterator output
     ostream_iterator<int> out(cout, " ");
+    cout << "iterator \n";
     cout << "Scores: ";
     copy(vec.begin(), vec.end(), out);
     cout << endl;
